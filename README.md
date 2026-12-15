@@ -1,6 +1,8 @@
 <img src="logo.png" width="80" alt="Hotels and Pets" align="right">
 
 # Hotels and Pets MCP Server (free, no key)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-williamhsu-hotelsandpets-mcp-eae58d9d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-williamhsu-hotelsandpets-mcp-eae58d9d)
+
 
 A free, public [Model Context Protocol](https://modelcontextprotocol.io) server for finding pet friendly hotels in the US, from [Hotels and Pets](https://www.hotelsandpets.com) (hotelsandpets.com).
 
